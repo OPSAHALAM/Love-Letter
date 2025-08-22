@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Love Letter</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: #ffe6e6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+
+    .mail {
+      font-size: 60px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .mail:hover {
+      transform: scale(1.2);
+    }
+
+    .letter {
+      display: none;
+      margin-top: 20px;
+      background: white;
+      padding: 20px;
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mail Icon -->
+  <div class="mail" onclick="showLetter()">📩</div>
+
+  <!-- Hidden Love Letter -->
+  <div class="letter" id="loveLetter">
+    <h2>My Love 💖</h2>
+    <p>
+      Every moment with you feels like magic.  
+      You are the smile on my face and the beat of my heart.  
+      Forever yours... 💌
+    </p>
+  </div>
+
+  <script>
+    function showLetter() {
+      document.getElementById("loveLetter").style.display = "block";
+    }
+  </script>
+</body>
+</html>
